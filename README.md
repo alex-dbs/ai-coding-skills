@@ -15,6 +15,8 @@ The `simple-english`, `humanizer`, `tdd`, and `writing-for-agents` skills come f
 | Skill | What it does | Source |
 | --- | --- | --- |
 | [`clean-code`](skills/clean-code/SKILL.md) | Language-independent rules for names, functions, comments, design, and tests. Includes a review workflow with one sub-agent per rule category. | This repository |
+| [`noise-reduction`](skills/noise-reduction/SKILL.md) | Removes unrelated edits from a git diff while preserving the intended change. | This repository |
+| [`code-simplification`](skills/code-simplification/SKILL.md) | Simplifies code for clarity while preserving exact behavior. Covers structure, naming, redundancy, and incremental checks. | This repository |
 | [`simple-english`](skills/simple-english/SKILL.md) | Writes and rewrites text in plain English in the spirit of ASD-STE100. | External: [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) |
 | [`humanizer`](skills/humanizer/SKILL.md) | Finds and removes common signs of AI-generated writing. | External: [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit), originally [blader/humanizer](https://github.com/blader/humanizer) |
 | [`tdd`](skills/tdd/SKILL.md) | Test-driven development with a red-green loop, seams, and guidance for test quality and mocking. | External: [mattpocock/skills: tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd) |
