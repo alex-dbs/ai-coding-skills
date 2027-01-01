@@ -1,0 +1,64 @@
+# AI Coding Skills
+
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
+A collection of agent skills for writing, reviewing, and improving code with AI.
+
+## About
+
+AI coding agents work better when they receive clear, focused instructions. This repository collects the skills I use every day for code quality, tests, and writing. Each skill follows the [Agent Skills](https://agentskills.io) format and works with any agent that supports that format.
+
+The `simple-english`, `humanizer`, `tdd`, and `writing-for-agents` skills come from external repositories. I copied them here so one command installs the full set. Each row in the table below links to the upstream source.
+
+## Skills
+
+| Skill | What it does | Source |
+| --- | --- | --- |
+| [`clean-code`](skills/clean-code/SKILL.md) | Language-independent rules for names, functions, comments, design, and tests. Includes a review workflow with one sub-agent per rule category. | This repository |
+| [`simple-english`](skills/simple-english/SKILL.md) | Writes and rewrites text in plain English in the spirit of ASD-STE100. | External: [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) |
+| [`humanizer`](skills/humanizer/SKILL.md) | Finds and removes common signs of AI-generated writing. | External: [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit), originally [blader/humanizer](https://github.com/blader/humanizer) |
+| [`tdd`](skills/tdd/SKILL.md) | Test-driven development with a red-green loop, seams, and guidance for test quality and mocking. | External: [mattpocock/skills: tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd) |
+| [`writing-for-agents`](skills/writing-for-agents/SKILL.md) | How to write skills, `AGENTS.md`, and other documents for agents. | External: [mattpocock/skills: writing-for-agents](https://github.com/mattpocock/skills/blob/main/skills/productivity/writing-for-agents/SKILL.md) |
+
+`tdd` refers to the `codebase-design` and `code-review` skills from the same upstream collection. Install them from [mattpocock/skills](https://github.com/mattpocock/skills) if you want those references to resolve.
+
+## Installation
+
+### Requirements
+
+- Node.js 22.20 or newer for the `npx skills` command.
+- An agent that supports Agent Skills, such as Claude Code, Codex, Cursor, or OpenCode.
+
+Install all skills into the current project:
+
+```bash
+npx skills add alex-dbs/ai-coding-skills --skill '*'
+```
+
+Install one skill:
+
+```bash
+npx skills add alex-dbs/ai-coding-skills --skill clean-code
+```
+
+Add `-g` to install the skills for all projects. The CLI asks for your agent and installation scope when you run it.
+
+You can also copy a skill folder into your agent's skills directory. For example:
+
+```bash
+cp -R skills/clean-code ~/.claude/skills/
+```
+
+## Usage
+
+Ask your agent to use a skill by name, or describe a task that matches its description. For example:
+
+```text
+Use clean-code to review this diff.
+Write this feature test-first with tdd.
+Rewrite this README with simple-english.
+```
+
+## License
+
+This repository is licensed under the MIT license. See the [`LICENSE`](LICENSE) file for more information. Skills copied from external repositories keep their upstream licenses.
