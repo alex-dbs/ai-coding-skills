@@ -26,6 +26,21 @@ The `simple-english`, `humanizer`, `tdd`, `writing-for-agents`, `codebase-design
 
 `tdd` uses `codebase-design` for interface vocabulary and `code-review` for its review stage. Both skills are included in this repository.
 
+## Hook
+
+[`turn-cleanup.ts`](hooks/post/turn-cleanup.ts) is an omp hook that runs an end-of-turn cleanup when the main agent changes repository files. It takes a snapshot at agent start, compares it at session stop, and sends one continuation request when tracked or untracked files changed. The request asks the agent to apply `code-simplification`, run the `noise-reduction` process on changed code, and run relevant checks. The hook skips sub-agent turns and permits one cleanup pass per turn.
+
+The hook needs `git` and `node` on `PATH`, and the `code-simplification` and `noise-reduction` skills available to omp. Both skills are in this repository.
+
+### Install
+
+Copy the hook into the omp agent hooks directory:
+
+```bash
+mkdir -p ~/.omp/agent/hooks/post
+cp hooks/post/turn-cleanup.ts ~/.omp/agent/hooks/post/turn-cleanup.ts
+```
+
 ## Installation
 
 ### Requirements
