@@ -8,7 +8,7 @@ A collection of agent skills for writing, reviewing, and improving code with AI.
 
 AI coding agents work better when they receive clear, focused instructions. This repository collects the skills I use every day for code quality, tests, and writing. Each skill follows the [Agent Skills](https://agentskills.io) format and works with any agent that supports that format.
 
-The `simple-english`, `humanizer`, `tdd`, `writing-for-agents`, `codebase-design`, and `code-review` skills come from external repositories. I copied them here so one command installs the full set. Each row in the table below links to the upstream source.
+The `simple-english`, `humanizer`, `meme-factory`, `tdd`, `writing-for-agents`, `codebase-design`, and `code-review` skills come from external repositories. I copied them here so one command installs the full set. Each row in the table below links to the upstream source.
 
 ## Skills
 
@@ -19,6 +19,7 @@ The `simple-english`, `humanizer`, `tdd`, `writing-for-agents`, `codebase-design
 | [`code-simplification`](skills/code-simplification/SKILL.md) | Simplifies code for clarity while preserving exact behavior. Covers structure, naming, redundancy, and incremental checks. | This repository |
 | [`simple-english`](skills/simple-english/SKILL.md) | Writes and rewrites text in plain English in the spirit of ASD-STE100. | External: [AminBlg/SimpleEnglish](https://github.com/AminBlg/SimpleEnglish) |
 | [`humanizer`](skills/humanizer/SKILL.md) | Finds and removes common signs of AI-generated writing. | External: [softaworks/agent-toolkit](https://github.com/softaworks/agent-toolkit), originally [blader/humanizer](https://github.com/blader/humanizer) |
+| [`meme-factory`](skills/meme-factory/SKILL.md) | Generates memes with the memegen.link API and textual meme formats. | External: [softaworks/agent-toolkit: meme-factory](https://github.com/softaworks/agent-toolkit/tree/main/skills/meme-factory) |
 | [`tdd`](skills/tdd/SKILL.md) | Test-driven development with a red-green loop, seams, and guidance for test quality and mocking. | External: [mattpocock/skills: tdd](https://github.com/mattpocock/skills/tree/main/skills/engineering/tdd) |
 | [`codebase-design`](skills/codebase-design/SKILL.md) | Shared vocabulary for designing deep modules, interfaces, seams, and testability. | External: [mattpocock/skills: codebase-design](https://github.com/mattpocock/skills/tree/main/skills/engineering/codebase-design) |
 | [`code-review`](skills/code-review/SKILL.md) | Reviews changes since a fixed point along the Standards and Spec axes with parallel sub-agents. | External: [mattpocock/skills: code-review](https://github.com/mattpocock/skills/tree/main/skills/engineering/code-review) |
